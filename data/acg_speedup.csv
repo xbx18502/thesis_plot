@@ -1,0 +1,4 @@
+,mpi,mpi-pipelined,nvshmem,nvshmem-pipelined,nvshmem-device-pipelined
+2,1.44,1.41,1.68,1.52,1.44
+4,1.76,1.91,2.09,2.39,2.43
+8,1.48,1.9,1.71,2.62,3.26
